@@ -1,0 +1,21 @@
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+WORKDIR /app
+
+COPY WebAPIExplorer.csproj ./
+COPY NuGet.config ./
+COPY WebAPIExplorer.sa3licx ./
+RUN dotnet restore
+
+COPY . ./
+RUN mkdir -p obj/Release/net10.0
+RUN cp WebAPIExplorer.sa3licx obj/Release/net10.0/.sa3licx
+RUN dotnet publish WebAPIExplorer.csproj -c Release -o /app/out --no-restore
+
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+
+COPY --from=build /app/out ./
+ENV ASPNETCORE_URLS=http://+:6000
+EXPOSE 6000
+
+ENTRYPOINT ["dotnet", "WebApiExplorer.dll"]

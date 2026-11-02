@@ -1,0 +1,4 @@
+# Local developer NuGet configs: these hold credentials for internal feeds
+# and must never be committed. The samples restore from nuget.org.
+/ASPNETCore/WebApiExplorer/src/NuGet.config
+/ASPNETCore/WebApiCore/WebApiCore/NuGet.config

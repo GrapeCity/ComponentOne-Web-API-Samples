@@ -19,8 +19,17 @@
         optionValues = '@(currentValue.ToString().Substring(0, currentValue.Length - 1))'.split(",");
         for (var i = 0; i < optionMenus.length; i++) {
             currentMenu = wijmo.Control.getControl('#' + optionMenus[i]);
-            if (currentMenu && menu !== currentMenu) {
-                currentMenu.inputElement.value = optionValues[i];
+            if (currentMenu) {
+                var hiddenInput = form.querySelector('input[type="hidden"][name="' + optionMenus[i] + '"]');
+                if (!hiddenInput) {
+                    hiddenInput = document.createElement('input');
+                    hiddenInput.type = 'hidden';
+                    hiddenInput.name = optionMenus[i];
+                    form.appendChild(hiddenInput);
+                }
+                hiddenInput.value = menu !== currentMenu
+                    ? optionValues[i]
+                    : currentMenu.inputElement.value;
             }
         }
         form.submit();

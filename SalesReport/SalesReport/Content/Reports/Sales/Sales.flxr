@@ -99,7 +99,7 @@ FROM  SalesByQuarter;</RecordSource>
         <Text>
           <Expression>ProductX</Expression>
         </Text>
-        <Format>c0</Format>
+        <Format>$#,##0</Format>
       </TextField>
       <TextField>
         <Name>fldProductY1</Name>
@@ -111,7 +111,7 @@ FROM  SalesByQuarter;</RecordSource>
         <Text>
           <Expression>ProductY</Expression>
         </Text>
-        <Format>c0</Format>
+        <Format>$#,##0</Format>
       </TextField>
       <TextField>
         <Name>fldProductZ1</Name>
@@ -123,7 +123,7 @@ FROM  SalesByQuarter;</RecordSource>
         <Text>
           <Expression>ProductZ</Expression>
         </Text>
-        <Format>c0</Format>
+        <Format>$#,##0</Format>
       </TextField>
       <TextField>
         <Name>Field6</Name>
@@ -299,7 +299,7 @@ FROM  SalesByQuarter;</RecordSource>
         <Text>
           <Expression>Sum(ProductX)</Expression>
         </Text>
-        <Format>c0</Format>
+        <Format>$#,##0</Format>
       </TextField>
       <TextField>
         <Name>Field4</Name>
@@ -363,7 +363,7 @@ FROM  SalesByQuarter;</RecordSource>
         <Text>
           <Expression>Sum(ProductY)</Expression>
         </Text>
-        <Format>c0</Format>
+        <Format>$#,##0</Format>
       </TextField>
       <TextField>
         <Name>Field12</Name>
@@ -406,7 +406,7 @@ FROM  SalesByQuarter;</RecordSource>
         <Text>
           <Expression>Sum(ProductY)</Expression>
         </Text>
-        <Format>c0</Format>
+        <Format>$#,##0</Format>
       </TextField>
     </Fields>
   </Report>

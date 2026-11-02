@@ -21,7 +21,7 @@
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>Employees</RecordSource>
         <RecordSourceType>TableDirect</RecordSourceType>
       </DataSource>
@@ -352,7 +352,7 @@
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
@@ -900,7 +900,7 @@ Parameters</Keywords>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>Products</RecordSource>
       </DataSource>
     </DataSources>
@@ -1769,7 +1769,7 @@ The </Value>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
@@ -2267,7 +2267,7 @@ When specified this way, the custom paper size is used regardless of what printe
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
@@ -2829,7 +2829,7 @@ The report also suppresses the page header on the first page by setting the </Va
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
@@ -3255,7 +3255,7 @@ Outlines</Keywords>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Employees.EmployeeID as EmployeeID,
        Employees.FirstName as FirstName,
        Employees.LastName as LastName,
@@ -4175,7 +4175,7 @@ Also this report demonstrates how a report can be customized with parameters.</V
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Employees.Country, 
        Employees.EmployeeID,
        Employees.LastName,
@@ -5260,14 +5260,14 @@ The Employee group is sorted by the employee's total sales in descending order.<
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID where Products.CategoryID in pCategory</RecordSource>
       </DataSource>
       <DataSource>
         <Name>dsCategories</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select CategoryID, CategoryName from Categories order by CategoryName</RecordSource>
       </DataSource>
     </DataSources>
@@ -6023,7 +6023,7 @@ This report contains a </Value>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select orderid, orders.customerid, companyname, employees.firstname, employees.lastname, orderdate, RequiredDate, shippeddate, Freight
   from (orders inner join customers on orders.customerid = customers.customerid) inner join employees on orders.employeeid = employees.employeeid
  where orders.CustomerID in pCustomers</RecordSource>
@@ -6037,7 +6037,7 @@ This report contains a </Value>
       <DataSource>
         <Name>dsCountries</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select Country, Count(*) as CustomerCount from Customers group by Country order by Country</RecordSource>
         <CalculatedFields>
           <CalculatedField>
@@ -6049,7 +6049,7 @@ This report contains a </Value>
       <DataSource>
         <Name>dsCustomers</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select CustomerID, CompanyName from Customers where Country = pCountry</RecordSource>
       </DataSource>
     </DataSources>
@@ -6886,20 +6886,20 @@ Charts</Keywords>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>Suppliers</RecordSource>
         <RecordSourceType>TableDirect</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>dsYears</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select distinct year(orderdate) as OrderYear from orders order by 1</RecordSource>
       </DataSource>
       <DataSource>
         <Name>dsChart</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select p.SupplierID, o.OrderDate, sum(od.Quantity * od.UnitPrice) as OrderSum
   from [Order Details] od, Orders o, Products p
  where od.OrderID = o.OrderID and od.ProductID = p.ProductID and year(o.OrderDate) = pYear
@@ -7794,7 +7794,7 @@ Note that ChartField uses the </Value>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>Products</RecordSource>
         <RecordSourceType>TableDirect</RecordSourceType>
       </DataSource>
@@ -8193,19 +8193,19 @@ The current subsection has Visible set to false so that it does not show in the 
       <DataSource>
         <Name>dsCategories</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select distinct Category from Cars order by Category</RecordSource>
       </DataSource>
       <DataSource>
         <Name>dsLeftBrands</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select distinct Brand from Cars where Category in pLeftCategories order by Brand</RecordSource>
       </DataSource>
       <DataSource>
         <Name>dsRightBrands</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select distinct Brand from Cars where Category in pRightCategories order by Brand</RecordSource>
       </DataSource>
     </DataSources>
@@ -8454,19 +8454,19 @@ BrandGroup_Footer.SubSections(0).Border.Color = pColor
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select * from Cars where Category in pCategories and Brand in pBrands</RecordSource>
       </DataSource>
       <DataSource>
         <Name>dsCategories</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select distinct Category from Cars order by Category</RecordSource>
       </DataSource>
       <DataSource>
         <Name>dsBrands</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select distinct Brand from Cars where Category in pCategories order by Brand</RecordSource>
       </DataSource>
     </DataSources>
@@ -8933,7 +8933,7 @@ Brands:
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select o.OrderID, 
        c.CompanyName,
        e.LastName,
@@ -9766,7 +9766,7 @@ The use of report.Layout.Overlay feature is also demonstrated (used here to show
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>Products</RecordSource>
         <RecordSourceType>TableDirect</RecordSourceType>
         <CalculatedFields>
@@ -9944,7 +9944,7 @@ Outlines</Keywords>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
@@ -10633,7 +10633,7 @@ endif</OnFormat>
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select c.*, (select count(*) from products p where p.CategoryID = c.CategoryID) as ProductCount from Categories c</RecordSource>
       </DataSource>
     </DataSources>
@@ -10891,7 +10891,7 @@ Subsection containing this text is has Visible = false so this text not showed i
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>Employees</RecordSource>
         <RecordSourceType>TableDirect</RecordSourceType>
         <CalculatedFields>
@@ -11376,26 +11376,26 @@ ACME Inc.,
       <DataSource>
         <Name>Products</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
       <DataSource>
         <Name>OrdersDetails</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select *, orders.orderid as OrderID from orders inner join [order details] on orders.orderid=[order details].orderid</RecordSource>
       </DataSource>
       <DataSource>
         <Name>Orders</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select * from orders</RecordSource>
       </DataSource>
       <DataSource>
         <Name>OrdersAmount</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Month(OrderDate) AS OrderMonth, Max(Amount) as MaxAmount, Min(Amount) as MinAmount, First(Amount) as FirstAmount, Last(Amount) as LastAmount
 FROM (SELECT orders.OrderID, Sum([Order Details].Quantity*[Order Details].UnitPrice) AS Amount, First(orders.OrderDate) as OrderDate
 FROM orders INNER JOIN [Order Details] ON orders.OrderID = [Order Details].OrderID
@@ -15418,26 +15418,26 @@ Bookmarks and hyperlinks are used to improve navigation within the report.</Valu
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
       <DataSource>
         <Name>OrdersDetails</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select *, orders.orderid as OrderID from orders inner join [order details] on orders.orderid=[order details].orderid</RecordSource>
       </DataSource>
       <DataSource>
         <Name>Orders</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select * from Orders</RecordSource>
       </DataSource>
       <DataSource>
         <Name>OrdersAmount</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT orders.OrderID, Sum([Order Details].Quantity*[Order Details].UnitPrice) AS Amount, First(orders.OrderDate) as OrderDate
 FROM orders INNER JOIN [Order Details] ON orders.OrderID = [Order Details].OrderID
 GROUP BY orders.OrderID</RecordSource>
@@ -15445,7 +15445,7 @@ GROUP BY orders.OrderID</RecordSource>
       <DataSource>
         <Name>Demo3D</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select * from Chart3DData</RecordSource>
       </DataSource>
     </DataSources>
@@ -16456,7 +16456,7 @@ Bookmarks and hyperlinks are used to improve navigation within the report.</Valu
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
@@ -17522,14 +17522,14 @@ FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.Category
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID where CategoryName=[paramCategoryName]</RecordSource>
       </DataSource>
       <DataSource>
         <Name>dsCategories</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select CategoryName from categories</RecordSource>
       </DataSource>
     </DataSources>
@@ -18001,20 +18001,20 @@ The chart shows the count of products in a specific category and different price
       <DataSource>
         <Name>Products</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
       </DataSource>
       <DataSource>
         <Name>Employees</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select * from employees</RecordSource>
       </DataSource>
       <DataSource>
         <Name>Customers</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=|DataDirectory|\C1NWind1.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(LocalDB)\MSSQLLocalDB;User Instance=True;Initial File Name=wwwroot/App_Data/C1NWind1.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>select * from customers</RecordSource>
       </DataSource>
     </DataSources>

@@ -1,20 +1,35 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.28922.388
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34024.191
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiExplorer", "src\WebApiExplorer.csproj", "{CD3BF997-34E0-49B4-9AF2-2DEAAA9FB559}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
+		GrapeCity|Any CPU = GrapeCity|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{CD3BF997-34E0-49B4-9AF2-2DEAAA9FB559}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{CD3BF997-34E0-49B4-9AF2-2DEAAA9FB559}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD3BF997-34E0-49B4-9AF2-2DEAAA9FB559}.GrapeCity|Any CPU.ActiveCfg = Release|Any CPU
+		{CD3BF997-34E0-49B4-9AF2-2DEAAA9FB559}.GrapeCity|Any CPU.Build.0 = Release|Any CPU
 		{CD3BF997-34E0-49B4-9AF2-2DEAAA9FB559}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CD3BF997-34E0-49B4-9AF2-2DEAAA9FB559}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63ED7B6B-922E-4E6C-930C-E082A1F7F696}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63ED7B6B-922E-4E6C-930C-E082A1F7F696}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63ED7B6B-922E-4E6C-930C-E082A1F7F696}.GrapeCity|Any CPU.ActiveCfg = GrapeCity|Any CPU
+		{63ED7B6B-922E-4E6C-930C-E082A1F7F696}.GrapeCity|Any CPU.Build.0 = GrapeCity|Any CPU
+		{63ED7B6B-922E-4E6C-930C-E082A1F7F696}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63ED7B6B-922E-4E6C-930C-E082A1F7F696}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24141A6A-8438-4710-B81E-4B98C41F3A03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24141A6A-8438-4710-B81E-4B98C41F3A03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24141A6A-8438-4710-B81E-4B98C41F3A03}.GrapeCity|Any CPU.ActiveCfg = GrapeCity|Any CPU
+		{24141A6A-8438-4710-B81E-4B98C41F3A03}.GrapeCity|Any CPU.Build.0 = GrapeCity|Any CPU
+		{24141A6A-8438-4710-B81E-4B98C41F3A03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24141A6A-8438-4710-B81E-4B98C41F3A03}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

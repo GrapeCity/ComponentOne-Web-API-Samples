@@ -13,7 +13,6 @@
       <Orientation>Portrait</Orientation>
       <PaperSize>Letter</PaperSize>
       <PageHeader>NotWithReportHdr</PageHeader>
-
     </Layout>
     <Font>
       <Name>Verdana</Name>
@@ -21,10 +20,10 @@
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>Employees</RecordSource>
-        <RecordSourceType>TableDirect</RecordSourceType>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>Select * From Employees</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>

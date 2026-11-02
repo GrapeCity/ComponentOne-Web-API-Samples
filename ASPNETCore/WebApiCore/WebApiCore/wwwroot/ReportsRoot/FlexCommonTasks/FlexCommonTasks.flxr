@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+﻿<?xml version="1.0"?>
 <Reports>
   <FormatVersion>1.0 1.0.0.0</FormatVersion>
   <Report ref="1">
@@ -20,10 +20,10 @@
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>Employees</RecordSource>
-        <RecordSourceType>TableDirect</RecordSourceType>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select * from Employees</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>
@@ -351,10 +351,11 @@
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Groups>
@@ -899,9 +900,10 @@ Parameters</Keywords>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>Products</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select * from Products</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <ReportParameters>
@@ -1524,7 +1526,7 @@ Next</OnFormat>
         </Value>
         <CheckMark>
           <Style>CustomSymbol</Style>
-          <CheckedSymbol>✓</CheckedSymbol>
+          <CheckedSymbol>âœ“</CheckedSymbol>
           <CheckedImage />
           <UncheckedImage />
           <IndeterminateImage />
@@ -1768,10 +1770,11 @@ The </Value>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Groups>
@@ -2266,10 +2269,11 @@ When specified this way, the custom paper size is used regardless of what printe
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Groups>
@@ -2828,10 +2832,11 @@ The report also suppresses the page header on the first page by setting the </Va
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Groups>
@@ -3254,8 +3259,8 @@ Outlines</Keywords>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Employees.EmployeeID as EmployeeID,
        Employees.FirstName as FirstName,
        Employees.LastName as LastName,
@@ -3265,9 +3270,10 @@ Outlines</Keywords>
        Products.ProductName as ProductName,
        od.UnitPrice as UnitPrice,
        od.Quantity as Quantity
-  FROM (([Order Details] od INNER JOIN Orders ON od.OrderID = Orders.OrderID)
+  FROM (("Order Details" od INNER JOIN Orders ON od.OrderID = Orders.OrderID)
        INNER JOIN Products ON od.ProductID = Products.ProductID)
        INNER JOIN Employees ON Orders.EmployeeID = Employees.EmployeeID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
         <CalculatedFields>
           <CalculatedField>
             <Name>FullName</Name>
@@ -4174,8 +4180,8 @@ Also this report demonstrates how a report can be customized with parameters.</V
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Employees.Country, 
        Employees.EmployeeID,
        Employees.LastName,
@@ -4183,20 +4189,22 @@ Also this report demonstrates how a report can be customized with parameters.</V
        Orders.ShippedDate,
        Orders.OrderID,
        Sum(od.UnitPrice*od.Quantity) as OrderSum
-  FROM Employees INNER JOIN ([Order Details] od INNER JOIN Orders ON od.OrderID = Orders.OrderID) ON Employees.EmployeeID = Orders.EmployeeID
- WHERE (((Orders.ShippedDate) Between pBeginningDate And pEndingDate))
+  FROM Employees INNER JOIN ("Order Details" od INNER JOIN Orders ON od.OrderID = Orders.OrderID) ON Employees.EmployeeID = Orders.EmployeeID
+ WHERE date(Orders.ShippedDate) Between date([pBeginningDate]) And date([pEndingDate])
  GROUP BY Employees.Country, 
-          Employees.EmployeeID,
+         Employees.EmployeeID,
           Employees.LastName,
           Employees.FirstName,
           Orders.ShippedDate,
           Orders.OrderID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
         <CalculatedFields>
           <CalculatedField>
             <Name>FullName</Name>
             <Expression>FirstName &amp; " " &amp; LastName</Expression>
           </CalculatedField>
         </CalculatedFields>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
     </DataSources>
     <ReportParameters>
@@ -5259,16 +5267,19 @@ The Employee group is sorted by the employee's total sales in descending order.<
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
-FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID where Products.CategoryID in pCategory</RecordSource>
+FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID where Products.CategoryID in [pCategory]</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
       <DataSource>
         <Name>dsCategories</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select CategoryID, CategoryName from Categories order by CategoryName</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <ReportParameters>
@@ -6022,11 +6033,13 @@ This report contains a </Value>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select orderid, orders.customerid, companyname, employees.firstname, employees.lastname, orderdate, RequiredDate, shippeddate, Freight
   from (orders inner join customers on orders.customerid = customers.customerid) inner join employees on orders.employeeid = employees.employeeid
- where orders.CustomerID in pCustomers</RecordSource>
+ where orders.CustomerID in [pCustomers]</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
         <CalculatedFields>
           <CalculatedField>
             <Name>Salesperson</Name>
@@ -6036,9 +6049,10 @@ This report contains a </Value>
       </DataSource>
       <DataSource>
         <Name>dsCountries</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select Country, Count(*) as CustomerCount from Customers group by Country order by Country</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
         <CalculatedFields>
           <CalculatedField>
             <Name>CountryDesc</Name>
@@ -6048,9 +6062,11 @@ This report contains a </Value>
       </DataSource>
       <DataSource>
         <Name>dsCustomers</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>select CustomerID, CompanyName from Customers where Country = pCountry</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select CustomerID, CompanyName from Customers where Country = [pCountry]</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
     </DataSources>
     <ReportParameters>
@@ -6885,31 +6901,35 @@ Charts</Keywords>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>Suppliers</RecordSource>
-        <RecordSourceType>TableDirect</RecordSourceType>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select * from Suppliers</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>dsYears</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select distinct strftime('%Y', orderdate) as OrderYear from orders order by 1</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>dsChart</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>
             select p.SupplierID, o.OrderDate, sum(od.Quantity * od.UnitPrice) as OrderSum
-            from [Order Details] od, Orders o, Products p
-            where od.OrderID = o.OrderID and od.ProductID = p.ProductID and strftime('%Y', o.OrderDate) = pYear
+            from "Order Details" od, Orders o, Products p
+            where od.OrderID = o.OrderID and od.ProductID = p.ProductID and strftime('%Y', o.OrderDate) = [pYear]
             group by p.SupplierID, o.OrderDate</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
     </DataSources>
     <ReportParameters>
       <ReportParameter>
         <Name>pYear</Name>
+        <Value sys="int">2014</Value>
         <AllowedValuesDefinition>
           <Binding>
             <DataSourceName>dsYears</DataSourceName>
@@ -7794,10 +7814,10 @@ Note that ChartField uses the </Value>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>Products</RecordSource>
-        <RecordSourceType>TableDirect</RecordSourceType>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select * from Products</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>
@@ -8193,26 +8213,34 @@ The current subsection has Visible set to false so that it does not show in the 
     <DataSources>
       <DataSource>
         <Name>dsCategories</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select distinct Category from Cars order by Category</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>dsLeftBrands</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>select distinct Brand from Cars where Category in pLeftCategories order by Brand</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select distinct Brand from Cars where Category in [pLeftCategories] order by Brand</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
       <DataSource>
         <Name>dsRightBrands</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>select distinct Brand from Cars where Category in pRightCategories order by Brand</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select distinct Brand from Cars where Category in [pRightCategories] order by Brand</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
     </DataSources>
     <ReportParameters>
       <ReportParameter>
         <Name>pLeftCategories</Name>
+        <Values>
+          <Item sys="string">SPORTS</Item>
+        </Values>
         <MultiValue>true</MultiValue>
         <AllowedValuesDefinition>
           <Binding>
@@ -8226,6 +8254,10 @@ The current subsection has Visible set to false so that it does not show in the 
       </ReportParameter>
       <ReportParameter>
         <Name>pLeftBrands</Name>
+        <Values>
+          <Item sys="string">Audi</Item>
+          <Item sys="string">BMW</Item>
+        </Values>
         <MultiValue>true</MultiValue>
         <AllowedValuesDefinition>
           <Binding>
@@ -8239,6 +8271,9 @@ The current subsection has Visible set to false so that it does not show in the 
       </ReportParameter>
       <ReportParameter>
         <Name>pRightCategories</Name>
+        <Values>
+          <Item sys="string">SPORTS</Item>
+        </Values>
         <MultiValue>true</MultiValue>
         <AllowedValuesDefinition>
           <Binding>
@@ -8252,6 +8287,9 @@ The current subsection has Visible set to false so that it does not show in the 
       </ReportParameter>
       <ReportParameter>
         <Name>pRightBrands</Name>
+        <Values>
+          <Item sys="string">Mercedes-Benz</Item>
+        </Values>
         <MultiValue>true</MultiValue>
         <AllowedValuesDefinition>
           <Binding>
@@ -8454,21 +8492,26 @@ BrandGroup_Footer.SubSections(0).Border.Color = pColor
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>select * from Cars where Category in pCategories and Brand in pBrands</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select * from Cars where Category in [pCategories] and Brand in [pBrands]</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
       <DataSource>
         <Name>dsCategories</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select distinct Category from Cars order by Category</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>dsBrands</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>select distinct Brand from Cars where Category in pCategories order by Brand</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select distinct Brand from Cars where Category in [pCategories] order by Brand</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
     </DataSources>
     <ReportParameters>
@@ -8488,6 +8531,10 @@ BrandGroup_Footer.SubSections(0).Border.Color = pColor
       </ReportParameter>
       <ReportParameter>
         <Name>pBrands</Name>
+        <Values>
+          <Item sys="string">Audi</Item>
+          <Item sys="string">BMW</Item>
+        </Values>
         <MultiValue>true</MultiValue>
         <AllowedValuesDefinition>
           <Binding>
@@ -8933,8 +8980,8 @@ Brands:
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select o.OrderID, 
        c.CompanyName,
        e.LastName,
@@ -8952,6 +8999,7 @@ Brands:
        o.ShipCountry
  from Orders o, Customers c, Employees e
 where o.CustomerID = c.CustomerID and o.EmployeeID = e.EmployeeID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Groups>
@@ -9766,10 +9814,10 @@ The use of report.Layout.Overlay feature is also demonstrated (used here to show
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>Products</RecordSource>
-        <RecordSourceType>TableDirect</RecordSourceType>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select * from Products</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
         <CalculatedFields>
           <CalculatedField>
             <Name>Ean</Name>
@@ -9944,10 +9992,11 @@ Outlines</Keywords>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Groups>
@@ -10633,9 +10682,10 @@ endif</OnFormat>
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select c.*, (select count(*) from products p where p.CategoryID = c.CategoryID) as ProductCount from Categories c</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>
@@ -10891,10 +10941,10 @@ Subsection containing this text is has Visible = false so this text not showed i
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>Employees</RecordSource>
-        <RecordSourceType>TableDirect</RecordSourceType>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select * from Employees</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
         <CalculatedFields>
           <CalculatedField>
             <Name>FullName</Name>
@@ -11376,32 +11426,36 @@ ACME Inc.,
     <DataSources>
       <DataSource>
         <Name>Products</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>OrdersDetails</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>select *, orders.orderid as OrderID from orders inner join [order details] on orders.orderid=[order details].orderid</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select *, orders.orderid as OrderID from orders inner join "Order Details" on orders.orderid="Order Details".orderid</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>Orders</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select * from orders</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>OrdersAmount</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>
             SELECT strftime('%m', OrderDate) AS OrderMonth, Max(Amount) as MaxAmount, Min(Amount) as MinAmount, First(Amount) as FirstAmount, Last(Amount) as LastAmount
-            FROM (SELECT orders.OrderID, Sum([Order Details].Quantity*[Order Details].UnitPrice) AS Amount, First(orders.OrderDate) as OrderDate
-            FROM orders INNER JOIN [Order Details] ON orders.OrderID = [Order Details].OrderID
-            WHERE strftime('%Y', [OrderDate])=2014 GROUP BY orders.OrderID)  AS [Amounts] group by strftime('%m', OrderDate)</RecordSource>
+            FROM (SELECT orders.OrderID, Sum("Order Details".Quantity*"Order Details".UnitPrice) AS Amount, First(orders.OrderDate) as OrderDate
+            FROM orders INNER JOIN "Order Details" ON orders.OrderID = "Order Details".OrderID
+            WHERE strftime('%Y', OrderDate)=2014 GROUP BY orders.OrderID)  AS Amounts group by strftime('%m', OrderDate)</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>
@@ -15419,36 +15473,41 @@ Bookmarks and hyperlinks are used to improve navigation within the report.</Valu
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>OrdersDetails</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>select *, orders.orderid as OrderID from orders inner join [order details] on orders.orderid=[order details].orderid</RecordSource>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>select *, orders.orderid as OrderID from orders inner join "Order Details" on orders.orderid="Order Details".orderid</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>Orders</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select * from Orders</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>OrdersAmount</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
-        <RecordSource>SELECT orders.OrderID, Sum([Order Details].Quantity*[Order Details].UnitPrice) AS Amount, First(orders.OrderDate) as OrderDate
-FROM orders INNER JOIN [Order Details] ON orders.OrderID = [Order Details].OrderID
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
+        <RecordSource>SELECT orders.OrderID, Sum("Order Details".Quantity*"Order Details".UnitPrice) AS Amount, First(orders.OrderDate) as OrderDate
+FROM orders INNER JOIN "Order Details" ON orders.OrderID = "Order Details".OrderID
 GROUP BY orders.OrderID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>Demo3D</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select * from Chart3DData</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>
@@ -16457,10 +16516,11 @@ Bookmarks and hyperlinks are used to improve navigation within the report.</Valu
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>
@@ -17523,16 +17583,19 @@ FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.Category
     <DataSources>
       <DataSource>
         <Name>Main</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID where CategoryName=[paramCategoryName]</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
+        <ParameterPassingMode>Literal</ParameterPassingMode>
       </DataSource>
       <DataSource>
         <Name>dsCategories</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select CategoryName from categories</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <ReportParameters>
@@ -18002,22 +18065,25 @@ The chart shows the count of products in a specific category and different price
     <DataSources>
       <DataSource>
         <Name>Products</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>SELECT Categories.*, Categories.CategoryID as CategoryID, Products.*
 FROM Categories INNER JOIN Products ON Categories.CategoryID = Products.CategoryID</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>Employees</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select * from employees</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
       <DataSource>
         <Name>Customers</Name>
-        <DataProvider>DbProviderFactory</DataProvider><FactoryName>System.Data.Sqlite</FactoryName>
-        <ConnectionString>Data Source=|DataDirectory|\C1NWind.db</ConnectionString>
+        <DataProvider>SQLite</DataProvider>
+        <ConnectionString>Data Source=wwwroot/App_Data/C1NWind.db</ConnectionString>
         <RecordSource>select * from customers</RecordSource>
+        <RecordSourceType>Text</RecordSourceType>
       </DataSource>
     </DataSources>
     <Sections>
@@ -20335,7 +20401,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>10</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 10⁰</Value>
+          <Value sys="string">TextAngle is 10â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20371,7 +20437,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>45</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 45⁰</Value>
+          <Value sys="string">TextAngle is 45â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20407,7 +20473,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>90</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 90⁰</Value>
+          <Value sys="string">TextAngle is 90â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20443,7 +20509,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>135</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 135⁰</Value>
+          <Value sys="string">TextAngle is 135â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20479,7 +20545,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>180</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 180⁰</Value>
+          <Value sys="string">TextAngle is 180â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20515,7 +20581,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>190</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 190⁰</Value>
+          <Value sys="string">TextAngle is 190â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20551,7 +20617,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>225</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 225⁰</Value>
+          <Value sys="string">TextAngle is 225â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20587,7 +20653,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>270</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 270⁰</Value>
+          <Value sys="string">TextAngle is 270â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20623,7 +20689,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>315</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 315⁰</Value>
+          <Value sys="string">TextAngle is 315â°</Value>
         </Text>
       </TextField>
       <TextField>
@@ -20659,7 +20725,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
         <Align>CenterMiddle</Align>
         <TextAngle>350</TextAngle>
         <Text>
-          <Value sys="string">TextAngle is 350⁰</Value>
+          <Value sys="string">TextAngle is 350â°</Value>
         </Text>
       </TextField>
       <ParagraphField>
@@ -20706,7 +20772,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Size>8</Size>
             </Font>
             <Text>
-              <Value sys="string">文本的旋转角度</Value>
+              <Value sys="string">æ–‡æœ¬çš„æ—‹è½¬è§’åº¦</Value>
             </Text>
           </ParagraphText>
           <ParagraphText>
@@ -20733,7 +20799,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Bold>true</Bold>
             </Font>
             <Text>
-              <Value sys="string">⁰</Value>
+              <Value sys="string">â°</Value>
             </Text>
           </ParagraphText>
         </Content>
@@ -20782,7 +20848,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Size>8</Size>
             </Font>
             <Text>
-              <Value sys="string">文本的旋转角度</Value>
+              <Value sys="string">æ–‡æœ¬çš„æ—‹è½¬è§’åº¦</Value>
             </Text>
           </ParagraphText>
           <ParagraphText>
@@ -20806,7 +20872,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Bold>true</Bold>
             </Font>
             <Text>
-              <Value sys="string">⁰</Value>
+              <Value sys="string">â°</Value>
             </Text>
           </ParagraphText>
         </Content>
@@ -20949,7 +21015,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Size>8</Size>
             </Font>
             <Text>
-              <Value sys="string">文本的旋转角度</Value>
+              <Value sys="string">æ–‡æœ¬çš„æ—‹è½¬è§’åº¦</Value>
             </Text>
           </ParagraphText>
           <ParagraphText>
@@ -20976,7 +21042,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Bold>true</Bold>
             </Font>
             <Text>
-              <Value sys="string">⁰</Value>
+              <Value sys="string">â°</Value>
             </Text>
           </ParagraphText>
         </Content>
@@ -21025,7 +21091,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Size>8</Size>
             </Font>
             <Text>
-              <Value sys="string">文本的旋转角度</Value>
+              <Value sys="string">æ–‡æœ¬çš„æ—‹è½¬è§’åº¦</Value>
             </Text>
           </ParagraphText>
           <ParagraphText>
@@ -21052,7 +21118,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Bold>true</Bold>
             </Font>
             <Text>
-              <Value sys="string">⁰</Value>
+              <Value sys="string">â°</Value>
             </Text>
           </ParagraphText>
         </Content>
@@ -21101,7 +21167,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Size>8</Size>
             </Font>
             <Text>
-              <Value sys="string">文本的旋转角度</Value>
+              <Value sys="string">æ–‡æœ¬çš„æ—‹è½¬è§’åº¦</Value>
             </Text>
           </ParagraphText>
           <ParagraphText>
@@ -21128,7 +21194,7 @@ Field5.ChartGroups3D.Group0.ChartData.UnboundData.PointSet.SeriesCollection.Item
               <Bold>true</Bold>
             </Font>
             <Text>
-              <Value sys="string">⁰</Value>
+              <Value sys="string">â°</Value>
             </Text>
           </ParagraphText>
         </Content>

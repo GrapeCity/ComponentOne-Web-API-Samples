@@ -1,4 +1,5 @@
-﻿@model WebApiExplorer.Models.GridExportImportOptions
+﻿@using WebApiExplorer.Models
+@model WebApiExplorer.Models.GridExportImportOptions
 @using Microsoft.Extensions.Configuration
 @inject IConfiguration Configuration
 
@@ -8,13 +9,7 @@
     var exporter = isMVCControl ? "c1.mvc.grid.ExcelExporter" : "wijmo.grid.ExcelExporter";
     var importer = "wijmo.grid.ExcelImporter";
     var title = string.Empty;
-    var format = new List<string> {
-#if NET20
-        "Xlsx","Xls","Csv"
-#else
-        "Xlsx","Csv"
-#endif
-    };
+    var format = new List<string> { "Xlsx","Csv" };
     if (Model.NeedExport)
     {
         title = Resource.FlexGridOptions_Export;
@@ -34,8 +29,8 @@
 
 <script>
     var format = "Xlsx", onlyCurrentPage = @(Convert.ToString(Model.OnlyCurrentPage == true ? true : false).ToLower()),
-        includeColumnHeaders = @(Convert.ToString(Model.IncludeColumnHeaders == true ? true : false).ToLower()),
-        serverUrl = '@(Configuration["WebAPIService"])';
+      includeColumnHeaders = @(Convert.ToString(Model.IncludeColumnHeaders == true ? true : false).ToLower()),
+      serverUrl = '@(Configuration["WebAPIService"])';
 
     function onlyCurrentPageChanged(arg) {
         onlyCurrentPage = arg;
@@ -104,22 +99,15 @@
             }
             @if (Model.NeedExport)
             {
-#if NET20
-                <c1-menu id="exportFormat" header="@(Resource.FlexGridOptions_ExportFormat + " <b>XLSX</b>")" execute-command="exportFormatChanged">
-                    <c1-menu-item header="XLSX" command-parameter="format[0]"></c1-menu-item>
-                    <c1-menu-item header="XLS" command-parameter="format[1]"></c1-menu-item>
-                    <c1-menu-item header="CSV" command-parameter="format[2]"></c1-menu-item>
-                </c1-menu>
-#else
                 <c1-menu id="exportFormat" header="@(Resource.FlexGridOptions_ExportFormat + " <b>XLSX</b>")" execute-command="exportFormatChanged">
                     <c1-menu-item header="XLSX" command-parameter="format[0]"></c1-menu-item>
                     <c1-menu-item header="CSV" command-parameter="format[1]"></c1-menu-item>
                 </c1-menu>
-#endif
+
                 <span>@Html.Raw(Resource.FlexGridOptions_ExportName) </span><input id="exportName" type="text" class="input-control" value="export" />
                 <button class="btn btn-primary" onclick="exportControl@(Model.ControlId)()">@Html.Raw(Resource.FlexGridOptions_ExportText)</button>
             }
-            @if (Model.NeedExport && Model.NeedImport)
+            @if (Model.NeedExport)
             {
                 @:&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
             }

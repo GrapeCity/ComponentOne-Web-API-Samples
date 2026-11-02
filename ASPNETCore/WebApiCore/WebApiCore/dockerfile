@@ -1,0 +1,28 @@
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+WORKDIR /app
+
+COPY WebApi.csproj ./
+COPY NuGet.config ./
+COPY WebApi.sa3licx ./
+RUN dotnet restore
+
+COPY . ./
+RUN mkdir -p obj/Release/net10.0
+RUN cp WebApi.sa3licx obj/Release/net10.0/.sa3licx
+RUN dotnet publish WebApi.csproj -c Release -o /app/out --no-restore
+
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+
+# Fonts for GrapeCity.Documents rendering (barcode/PDF/Excel/report images).
+# The base image ships without any fonts; text measurement throws
+# "TextFormat has no associated Font" without these.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends fontconfig fonts-liberation \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY --from=build /app/out ./
+ENV ASPNETCORE_URLS=http://+:6100
+EXPOSE 6100
+
+ENTRYPOINT ["dotnet", "WebApi.dll"]

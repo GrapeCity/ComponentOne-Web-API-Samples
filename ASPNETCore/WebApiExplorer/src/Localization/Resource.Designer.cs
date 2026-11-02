@@ -19,10 +19,10 @@ namespace WebApiExplorer.Localization {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "16.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    public class Resource {
+    internal class Resource {
         
         private static global::System.Resources.ResourceManager resourceMan;
         
@@ -36,7 +36,7 @@ namespace WebApiExplorer.Localization {
         ///   Returns the cached ResourceManager instance used by this class.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        public static global::System.Resources.ResourceManager ResourceManager {
+        internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
                     global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("WebApiExplorer.Localization.Resource", typeof(Resource).Assembly);
@@ -51,7 +51,7 @@ namespace WebApiExplorer.Localization {
         ///   resource lookups using this strongly typed resource class.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        public static global::System.Globalization.CultureInfo Culture {
+        internal static global::System.Globalization.CultureInfo Culture {
             get {
                 return resourceCulture;
             }
@@ -63,7 +63,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Documentation.
         /// </summary>
-        public static string ControlLayout_Documentation {
+        internal static string ControlLayout_Documentation {
             get {
                 return ResourceManager.GetString("ControlLayout_Documentation", resourceCulture);
             }
@@ -72,7 +72,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Sample.
         /// </summary>
-        public static string ControlLayout_Sample {
+        internal static string ControlLayout_Sample {
             get {
                 return ResourceManager.GetString("ControlLayout_Sample", resourceCulture);
             }
@@ -81,7 +81,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Source.
         /// </summary>
-        public static string ControlLayout_Source {
+        internal static string ControlLayout_Source {
             get {
                 return ResourceManager.GetString("ControlLayout_Source", resourceCulture);
             }
@@ -90,7 +90,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Description.
         /// </summary>
-        public static string ControlList_Description {
+        internal static string ControlList_Description {
             get {
                 return ResourceManager.GetString("ControlList_Description", resourceCulture);
             }
@@ -99,7 +99,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to HTTP Status Code.
         /// </summary>
-        public static string ControlList_HTTPStatusCode {
+        internal static string ControlList_HTTPStatusCode {
             get {
                 return ResourceManager.GetString("ControlList_HTTPStatusCode", resourceCulture);
             }
@@ -108,7 +108,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Reason.
         /// </summary>
-        public static string ControlList_Reason {
+        internal static string ControlList_Reason {
             get {
                 return ResourceManager.GetString("ControlList_Reason", resourceCulture);
             }
@@ -117,7 +117,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Response Messages.
         /// </summary>
-        public static string ControlList_ResponseMessages {
+        internal static string ControlList_ResponseMessages {
             get {
                 return ResourceManager.GetString("ControlList_ResponseMessages", resourceCulture);
             }
@@ -126,7 +126,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Response Schema.
         /// </summary>
-        public static string ControlList_ResponseSchema {
+        internal static string ControlList_ResponseSchema {
             get {
                 return ResourceManager.GetString("ControlList_ResponseSchema", resourceCulture);
             }
@@ -135,7 +135,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Features.
         /// </summary>
-        public static string ControlsNav_Features {
+        internal static string ControlsNav_Features {
             get {
                 return ResourceManager.GetString("ControlsNav_Features", resourceCulture);
             }
@@ -144,7 +144,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Chinese.
         /// </summary>
-        public static string CultureChinese {
+        internal static string CultureChinese {
             get {
                 return ResourceManager.GetString("CultureChinese", resourceCulture);
             }
@@ -153,7 +153,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Dutch.
         /// </summary>
-        public static string CultureDutch {
+        internal static string CultureDutch {
             get {
                 return ResourceManager.GetString("CultureDutch", resourceCulture);
             }
@@ -162,7 +162,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to English.
         /// </summary>
-        public static string CultureEnglish {
+        internal static string CultureEnglish {
             get {
                 return ResourceManager.GetString("CultureEnglish", resourceCulture);
             }
@@ -171,7 +171,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to French.
         /// </summary>
-        public static string CultureFrench {
+        internal static string CultureFrench {
             get {
                 return ResourceManager.GetString("CultureFrench", resourceCulture);
             }
@@ -180,7 +180,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to German.
         /// </summary>
-        public static string CultureGerman {
+        internal static string CultureGerman {
             get {
                 return ResourceManager.GetString("CultureGerman", resourceCulture);
             }
@@ -189,7 +189,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Italian.
         /// </summary>
-        public static string CultureItalian {
+        internal static string CultureItalian {
             get {
                 return ResourceManager.GetString("CultureItalian", resourceCulture);
             }
@@ -198,7 +198,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Japanese.
         /// </summary>
-        public static string CultureJapanese {
+        internal static string CultureJapanese {
             get {
                 return ResourceManager.GetString("CultureJapanese", resourceCulture);
             }
@@ -207,7 +207,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Korean.
         /// </summary>
-        public static string CultureKorean {
+        internal static string CultureKorean {
             get {
                 return ResourceManager.GetString("CultureKorean", resourceCulture);
             }
@@ -216,7 +216,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Spanish.
         /// </summary>
-        public static string CultureSpanish {
+        internal static string CultureSpanish {
             get {
                 return ResourceManager.GetString("CultureSpanish", resourceCulture);
             }
@@ -225,7 +225,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export.
         /// </summary>
-        public static string FlexGridOptions_Export {
+        internal static string FlexGridOptions_Export {
             get {
                 return ResourceManager.GetString("FlexGridOptions_Export", resourceCulture);
             }
@@ -234,7 +234,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export Format:.
         /// </summary>
-        public static string FlexGridOptions_ExportFormat {
+        internal static string FlexGridOptions_ExportFormat {
             get {
                 return ResourceManager.GetString("FlexGridOptions_ExportFormat", resourceCulture);
             }
@@ -243,7 +243,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export &amp; Import.
         /// </summary>
-        public static string FlexGridOptions_ExportImport {
+        internal static string FlexGridOptions_ExportImport {
             get {
                 return ResourceManager.GetString("FlexGridOptions_ExportImport", resourceCulture);
             }
@@ -252,7 +252,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export Name :.
         /// </summary>
-        public static string FlexGridOptions_ExportName {
+        internal static string FlexGridOptions_ExportName {
             get {
                 return ResourceManager.GetString("FlexGridOptions_ExportName", resourceCulture);
             }
@@ -261,7 +261,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export.
         /// </summary>
-        public static string FlexGridOptions_ExportText {
+        internal static string FlexGridOptions_ExportText {
             get {
                 return ResourceManager.GetString("FlexGridOptions_ExportText", resourceCulture);
             }
@@ -270,7 +270,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Import.
         /// </summary>
-        public static string FlexGridOptions_Import {
+        internal static string FlexGridOptions_Import {
             get {
                 return ResourceManager.GetString("FlexGridOptions_Import", resourceCulture);
             }
@@ -279,7 +279,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Import.
         /// </summary>
-        public static string FlexGridOptions_ImportText {
+        internal static string FlexGridOptions_ImportText {
             get {
                 return ResourceManager.GetString("FlexGridOptions_ImportText", resourceCulture);
             }
@@ -288,7 +288,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to IncludeColumnHeaders:.
         /// </summary>
-        public static string FlexGridOptions_IncludeColumnHeaders {
+        internal static string FlexGridOptions_IncludeColumnHeaders {
             get {
                 return ResourceManager.GetString("FlexGridOptions_IncludeColumnHeaders", resourceCulture);
             }
@@ -297,7 +297,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to OnlyCurrentPage:.
         /// </summary>
-        public static string FlexGridOptions_OnlyCurrentPage {
+        internal static string FlexGridOptions_OnlyCurrentPage {
             get {
                 return ResourceManager.GetString("FlexGridOptions_OnlyCurrentPage", resourceCulture);
             }
@@ -306,7 +306,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ~/Content/css/gcicons.css.
         /// </summary>
-        public static string GcIconsCssPath {
+        internal static string GcIconsCssPath {
             get {
                 return ResourceManager.GetString("GcIconsCssPath", resourceCulture);
             }
@@ -315,7 +315,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export.
         /// </summary>
-        public static string ImageExportOptions_Export {
+        internal static string ImageExportOptions_Export {
             get {
                 return ResourceManager.GetString("ImageExportOptions_Export", resourceCulture);
             }
@@ -324,7 +324,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export Format :.
         /// </summary>
-        public static string ImageExportOptions_ExportFormat {
+        internal static string ImageExportOptions_ExportFormat {
             get {
                 return ResourceManager.GetString("ImageExportOptions_ExportFormat", resourceCulture);
             }
@@ -333,7 +333,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Export.
         /// </summary>
-        public static string ImageExportOptions_ExportText {
+        internal static string ImageExportOptions_ExportText {
             get {
                 return ResourceManager.GetString("ImageExportOptions_ExportText", resourceCulture);
             }
@@ -342,7 +342,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Height :.
         /// </summary>
-        public static string ImageExportOptions_Height {
+        internal static string ImageExportOptions_Height {
             get {
                 return ResourceManager.GetString("ImageExportOptions_Height", resourceCulture);
             }
@@ -351,7 +351,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Width :.
         /// </summary>
-        public static string ImageExportOptions_Width {
+        internal static string ImageExportOptions_Width {
             get {
                 return ResourceManager.GetString("ImageExportOptions_Width", resourceCulture);
             }
@@ -360,25 +360,16 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ComponentOne.
         /// </summary>
-        public static string Layout_ComponentOne {
+        internal static string Layout_ComponentOne {
             get {
                 return ResourceManager.GetString("Layout_ComponentOne", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to http://www.grapecity.com/.
+        ///   Looks up a localized string similar to MESCIUS inc. All rights reserved..
         /// </summary>
-        public static string Layout_GrapeCityUrl {
-            get {
-                return ResourceManager.GetString("Layout_GrapeCityUrl", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to GrapeCity, Inc. All Rights Reserved..
-        /// </summary>
-        public static string Layout_License1 {
+        internal static string Layout_License1 {
             get {
                 return ResourceManager.GetString("Layout_License1", resourceCulture);
             }
@@ -387,7 +378,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to All product and company names here in may be trademarks of their respective owners..
         /// </summary>
-        public static string Layout_License2 {
+        internal static string Layout_License2 {
             get {
                 return ResourceManager.GetString("Layout_License2", resourceCulture);
             }
@@ -396,16 +387,25 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ASP.NET Web API Explorer.
         /// </summary>
-        public static string Layout_LongTitle {
+        internal static string Layout_LongTitle {
             get {
                 return ResourceManager.GetString("Layout_LongTitle", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to https://www.grapecity.com/en/webapi/.
+        ///   Looks up a localized string similar to http://developer.mescius.com/.
         /// </summary>
-        public static string Layout_ProductUrl {
+        internal static string Layout_MesciusUrl {
+            get {
+                return ResourceManager.GetString("Layout_MesciusUrl", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to https://developer.mescius.com/webapi/.
+        /// </summary>
+        internal static string Layout_ProductUrl {
             get {
                 return ResourceManager.GetString("Layout_ProductUrl", resourceCulture);
             }
@@ -414,7 +414,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Web API Explorer.
         /// </summary>
-        public static string Layout_ShortTitle {
+        internal static string Layout_ShortTitle {
             get {
                 return ResourceManager.GetString("Layout_ShortTitle", resourceCulture);
             }
@@ -423,7 +423,7 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Have you seen this? C1Studio Web API.
         /// </summary>
-        public static string Layout_TwitterText {
+        internal static string Layout_TwitterText {
             get {
                 return ResourceManager.GetString("Layout_TwitterText", resourceCulture);
             }
@@ -432,34 +432,70 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to About.
         /// </summary>
-        public static string SiteNav_About {
+        internal static string SiteNav_About {
             get {
                 return ResourceManager.GetString("SiteNav_About", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to https://www.grapecity.com/en/webapi/.
+        ///   Looks up a localized string similar to https://developer.mescius.com/componentone/net-server-side-web-api.
         /// </summary>
-        public static string SiteNav_AboutUrl {
+        internal static string SiteNav_AboutUrl {
             get {
                 return ResourceManager.GetString("SiteNav_AboutUrl", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to FREE TRIAL.
+        ///   Looks up a localized string similar to Demos.
         /// </summary>
-        public static string SiteNav_FreeTrial {
+        internal static string SiteNav_Demos {
+            get {
+                return ResourceManager.GetString("SiteNav_Demos", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to https://developer.mescius.com/componentone/demos.
+        /// </summary>
+        internal static string SiteNav_DemosUrl {
+            get {
+                return ResourceManager.GetString("SiteNav_DemosUrl", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Docs.
+        /// </summary>
+        internal static string SiteNav_Docs {
+            get {
+                return ResourceManager.GetString("SiteNav_Docs", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to https://developer.mescius.com/componentone/docs/webapi.
+        /// </summary>
+        internal static string SiteNav_DocsUrl {
+            get {
+                return ResourceManager.GetString("SiteNav_DocsUrl", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Download.
+        /// </summary>
+        internal static string SiteNav_FreeTrial {
             get {
                 return ResourceManager.GetString("SiteNav_FreeTrial", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to https://www.grapecity.com/en/download/componentone-studio.
+        ///   Looks up a localized string similar to https://developer.mescius.com/componentone/download.
         /// </summary>
-        public static string SiteNav_FreeTrialUrl {
+        internal static string SiteNav_FreeTrialUrl {
             get {
                 return ResourceManager.GetString("SiteNav_FreeTrialUrl", resourceCulture);
             }
@@ -468,34 +504,52 @@ namespace WebApiExplorer.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Pricing.
         /// </summary>
-        public static string SiteNav_Pricing {
+        internal static string SiteNav_Pricing {
             get {
                 return ResourceManager.GetString("SiteNav_Pricing", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to https://www.grapecity.com/en/pricing.
+        ///   Looks up a localized string similar to https://developer.mescius.com/componentone/pricing.
         /// </summary>
-        public static string SiteNav_PricingUrl {
+        internal static string SiteNav_PricingUrl {
             get {
                 return ResourceManager.GetString("SiteNav_PricingUrl", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Samples.
+        /// </summary>
+        internal static string SiteNav_Samples {
+            get {
+                return ResourceManager.GetString("SiteNav_Samples", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to https://developer.mescius.com/componentone/samples.
+        /// </summary>
+        internal static string SiteNav_SamplesUrl {
+            get {
+                return ResourceManager.GetString("SiteNav_SamplesUrl", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Support.
         /// </summary>
-        public static string SiteNav_Support {
+        internal static string SiteNav_Support {
             get {
                 return ResourceManager.GetString("SiteNav_Support", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to http://supportone.componentone.com/login.
+        ///   Looks up a localized string similar to https://developer.mescius.com/my-account/my-support.
         /// </summary>
-        public static string SiteNav_SupportUrl {
+        internal static string SiteNav_SupportUrl {
             get {
                 return ResourceManager.GetString("SiteNav_SupportUrl", resourceCulture);
             }

@@ -78,6 +78,11 @@ namespace WebApiExplorer
         public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 #endif
         {
+            var pathBase = System.Environment.GetEnvironmentVariable("BASE_PATH");
+            if (!string.IsNullOrEmpty(pathBase))
+            {
+                app.UsePathBase(pathBase);
+            }
             if (env.IsDevelopment())
             {
                 app.UseDeveloperExceptionPage();

@@ -20,7 +20,7 @@
       <DataSource>
         <Name>Main</Name>
         <DataProvider>OLEDB</DataProvider>
-        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(localdb)\v11.0;Initial File Name=|DataDirectory|\C1NWind.mdf;Persist Security Info=False</ConnectionString>
+        <ConnectionString>Provider=SQLNCLI11;Integrated Security=SSPI;Data Source=(localdb)\v11.0;Initial File Name=wwwroot/App_Data\wwwroot\App_Data\C1NWind.mdf;Persist Security Info=False</ConnectionString>
         <RecordSource>dbo.[Alphabetical List of Products]</RecordSource>
         <RecordSourceType>StoredProcedure</RecordSourceType>
       </DataSource>
