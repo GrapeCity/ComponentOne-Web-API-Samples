@@ -22,7 +22,7 @@ ComponentOne Web API is suited to .NET developers building applications that nee
 
 ### **Repository Organization**
 
-ample projects are organized into folders by framework or scenario. The `ASPNETCore` folder contains ASP.NET Core examples; other folders include Excel, sales analysis, reporting, and Web API Explorer scenarios. Check each project and any sample-specific instructions for dependencies, configuration, and hosting requirements.
+Sample projects are organized into folders by framework or scenario. The `ASPNETCore` folder contains ASP.NET Core examples; other folders include Excel, sales analysis, reporting, and Web API Explorer scenarios. Check each project and any sample-specific instructions for dependencies, configuration, and hosting requirements.
 
 The samples are also included with the full ComponentOne download and installation. They reference ComponentOne packages but do not include the packages themselves. Packages can be obtained from NuGet.org.
 
