@@ -33,7 +33,7 @@ The samples are also included with the full ComponentOne download and installati
 
 * ASP.NET Web API and ASP.NET Core
 * .NET Framework 4.6.2+
-* .NET 8+
+* .NET 6+
 * C# and HTTP-based services
 * Microsoft Visual Studio 2017+
 * .NET SDK and CLI
